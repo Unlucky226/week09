@@ -1,0 +1,15 @@
+{
+  "n_trees": 300,
+  "forest": {
+    "model__max_depth": null,
+    "model__max_features": 0.902165560356813,
+    "model__min_samples_leaf": 9
+  },
+  "boosting": {
+    "model__learning_rate": 0.03756560040604225,
+    "model__max_depth": 4,
+    "model__min_samples_leaf": 44,
+    "model__subsample": 0.7571172192068059
+  },
+  "boosting_rounds": 418
+}
